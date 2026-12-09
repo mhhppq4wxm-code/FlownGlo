@@ -11,9 +11,14 @@
     "deploy:dev": "astro build && wrangler deploy"
   },
   "dependencies": {
-    "astro": "^7.4.14",
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/prism": "^4.1.2",
     "@astrojs/react": "^5.0.0",
     "@astrojs/sitemap": "^3.0.0",
+    "@astrojs/vite-plugin-astro": "^0.1.4",
+    "@sentry/astro": "^11.25.0",
+    "@spotlightjs/astro": "^3.2.6",
+    "astro": "^7.4.14",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
@@ -25,4 +30,3 @@
     "wrangler": "^4.0.0"
   }
 }
-
